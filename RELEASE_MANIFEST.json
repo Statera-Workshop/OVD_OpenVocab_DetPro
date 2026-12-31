@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "ov_detpro_model.pth",
+      "run": "ov_detpro",
+      "sha256": "af890d561f37bfc6b85e3288eb177433ba071264c5d667b6f22bbd308190ad96",
+      "mb": 19.4
+    }
+  ]
+}
