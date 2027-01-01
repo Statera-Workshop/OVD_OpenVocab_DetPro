@@ -8,7 +8,7 @@ Part of the Physical AI Spider Grid (PAI-SG) of the Statera Working Group. **S l
 
 | item | function (Taxonomy) | learning paradigm | evidence_level | S verdict (seed 777) | value (seed 777) | seeds passed |
 |---|---|---|---|---|---|---|
-| DetPro | `perception.detection` | supervised on base categories + the method's weak supervision | from_scratch detector with a frozen public CLIP, S budget | pass | 1.000 | 1 / 1 |
+| DetPro | `perception.detection` | supervised on base categories + the method's weak supervision | from_scratch detector with a frozen public CLIP, S budget | pass | 1.000 | 3 / 3 |
 
 ## Method
 
@@ -27,6 +27,10 @@ Value: AP50 of the 16 novel categories.
 | seed | run | value | reference | minimum | loss first 10 % -> last 10 % | S verdict |
 |---|---|---|---|---|---|---|
 | 777 | `ov_detpro` | 1.000 | 0.008 | 0.208 | 2.070 -> 0.680 | pass |
+| 778 | `ov_detpro_s778` | 0.986 | 0.008 | 0.208 | 2.080 -> 0.677 | pass |
+| 779 | `ov_detpro_s779` | 1.000 | 0.008 | 0.208 | 2.055 -> 0.680 | pass |
+
+All 3 finished seeds: mean 0.995, range 0.986 - 1.000 (failed runs included).
 
 ![training loss](curve.png)
 
