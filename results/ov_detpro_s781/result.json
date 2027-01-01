@@ -1,0 +1,34 @@
+{
+  "model": "ov_detpro_s781",
+  "group": "OVD",
+  "stage": "S-train",
+  "metric": "AP50_novel",
+  "value": 0.993801652892562,
+  "baseline": 0.008327913676261149,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.2083
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2027-01-01 19:46:50",
+  "extra": {
+    "params": 4825382,
+    "light_reimplementation": true,
+    "data": "synthetic",
+    "seed": 781,
+    "bs": 32,
+    "images": 4000,
+    "ap50_base": 0.9966346153846154,
+    "simple_reference": 0.008327913676261149,
+    "steps_total": 19207,
+    "train_min": 9.0,
+    "peak_vram_gb": 1.83,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 2.077801188681426,
+  "last10_loss": 0.6723470471555826,
+  "steps": 14995,
+  "gpu_h": 0.151,
+  "end": "2027-01-01 19:55:54"
+}
